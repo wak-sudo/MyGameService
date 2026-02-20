@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="index.js"></script>
+    <title>Enter Your Nickname</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #121212;
+            color: #e0e0e0;
+        }
+        .container {
+            text-align: center;
+            background: #1f1f1f;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+            max-width: 400px;
+            width: 100%;
+        }
+        h2 {
+            color: #76ff03;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+        input {
+            padding: 12px;
+            margin-right: 10px;
+            border: 1px solid #555;
+            background: #3a3a3a;
+            color: #fff;
+            border-radius: 5px;
+            width: 80%;
+            margin-bottom: 20px;
+        }
+        input::placeholder {
+            color: #bbb;
+        }
+        button {
+            padding: 12px 20px;
+            border: none;
+            background: #76ff03;
+            color: rgb(0, 0, 0);
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s, transform 0.2s;
+        }
+        button:hover {
+            background: #66bb6a;
+            transform: translateY(-2px);
+        }
+        button:active {
+            background: #4caf50;
+            transform: translateY(1px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Provide your nickname</h2> 
+        <input type="text" name="nickname" id="nickname" autofocus placeholder="Enter nickname">
+        <button id="acceptBtn" onclick="sendNickname()">Accept</button>
+    </div>
+</body>
+</html>

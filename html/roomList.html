@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="roomListClientBundle.js"></script>
+    <title>Lobby</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            height: 100vh;
+            background-color: #121212;
+            color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 100%;
+            text-align: center;
+            padding: 10px;
+            background: #1f1f1f;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+            border-radius: 15px;
+            max-width: 400px;
+        }
+
+        .room-list {
+            margin-top: 30px;
+            width: 100%;
+            padding: 20px;
+            background: #1f1f1f;
+            border-radius: 10px;
+        }
+
+        .room {
+            display: flex;
+            justify-content: space-between;
+            background: #333;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+        }
+
+        button {
+            margin: 8px;
+            padding: 10px 20px;
+            border: none;
+            background: #76ff03;
+            color: rgb(0, 0, 0);
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #66bb6a;
+            transform: translateY(-2px);
+        }
+
+        button:active {
+            background: #4caf50;
+            transform: translateY(1px);
+        }
+
+        input {
+            padding: 8px;
+            margin: 10px;
+            border: 1px solid #555;
+            border-radius: 5px;
+            width: 50%;
+            background-color: #3a3a3a;
+            color: #f4f4f4;
+            height: 20px;
+        }
+
+        input::placeholder {
+            color: #bbb;
+        }
+
+        .room-container {
+            border: 1px solid #555;
+            padding: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            background-color: #444;
+            border-radius: 5px;
+        }
+
+        .info {
+            flex-grow: 1;
+        }
+
+        .join-container {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            margin-top: 15px;
+        }
+
+        .join-container input {
+            width: 50%;
+        }
+
+        .join-container button {
+            width: 50%;
+        }
+
+        .nickname-border {
+            font-size: 20px;
+            font-weight: bold;
+            color: #76ff03;
+            letter-spacing: 1px;
+            margin-top: 10px;
+            padding: 5px;
+            background-color: #333;
+            border-radius: 5px;
+            display: inline-block;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <label class="nickname-border">Nick:&nbsp;<label id="nickname-label"></label></label>
+        <br>
+        <div class="join-container">
+            <input type="text" autofocus id="text-room-id" placeholder="Room ID">
+            <button id="join-room" onclick="roomListClientLib.joinClicked()">Join</button>
+        </div>
+        <br>
+        <button id="create-room" onclick="roomListClientLib.createRoom()">Create Room</button>
+        <button id="refresh-list" onclick="roomListClientLib.refreshList()">Refresh</button>
+    </div>
+
+    <div class="room-list" id="room-list"></div>
+</body>
+</html>
