@@ -23,7 +23,7 @@ module.exports = [
                 type: 'var',
             },
         },
-        entry: './jsBuild/gameClient.js',
+        entry: './jsBuild/GameClient.js',
         mode: 'development',
 
     },
@@ -37,7 +37,7 @@ module.exports = [
                 type: 'var',
             },
         },
-        entry: './jsBuild/error.js',
+        entry: './jsBuild/Error.js',
         mode: 'development',
 
     },
